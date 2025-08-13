@@ -1,0 +1,95 @@
+import { NodeDatum } from "@/types/types";
+
+export const NODES: NodeDatum[] = [
+  {
+    id: "n1",
+    name: "Lahore",
+    x: 60,
+    y: 30,
+    metrics: { crimes: 45, blasts: 3, thefts: 28, incidents: 65 },
+    series: {
+      crimes: [10, 8, 9, 7, 11],
+      blasts: [1, 0, 1, 0, 1],
+      thefts: [5, 6, 4, 7, 6],
+      incidents: [12, 14, 13, 12, 14],
+    },
+  },
+  {
+    id: "n2",
+    name: "Faisalabad",
+    x: 70,
+    y: 38,
+    metrics: { crimes: 30, blasts: 1, thefts: 20, incidents: 50 },
+    series: {
+      crimes: [6, 5, 7, 6, 6],
+      blasts: [0, 1, 0, 0, 0],
+      thefts: [4, 3, 5, 4, 4],
+      incidents: [10, 9, 11, 10, 10],
+    },
+  },
+  {
+    id: "n3",
+    name: "Rawalpindi",
+    x: 58,
+    y: 15,
+    metrics: { crimes: 28, blasts: 2, thefts: 16, incidents: 40 },
+    series: {
+      crimes: [5, 6, 5, 6, 6],
+      blasts: [0, 1, 0, 0, 1],
+      thefts: [3, 4, 3, 3, 3],
+      incidents: [8, 8, 8, 8, 8],
+    },
+  },
+  {
+    id: "n4",
+    name: "Multan",
+    x: 55,
+    y: 55,
+    metrics: { crimes: 22, blasts: 1, thefts: 14, incidents: 35 },
+    series: {
+      crimes: [4, 5, 4, 4, 5],
+      blasts: [0, 0, 0, 1, 0],
+      thefts: [3, 2, 3, 3, 3],
+      incidents: [7, 6, 8, 7, 7],
+    },
+  },
+  {
+    id: "n5",
+    name: "Sialkot",
+    x: 65,
+    y: 20,
+    metrics: { crimes: 18, blasts: 0, thefts: 12, incidents: 28 },
+    series: {
+      crimes: [3, 4, 3, 4, 4],
+      blasts: [0, 0, 0, 0, 0],
+      thefts: [2, 2, 3, 2, 3],
+      incidents: [6, 5, 6, 5, 6],
+    },
+  },
+  {
+    id: "n6",
+    name: "Bahawalpur",
+    x: 65,
+    y: 70,
+    metrics: { crimes: 15, blasts: 0, thefts: 9, incidents: 20 },
+    series: {
+      crimes: [2, 3, 4, 3, 3],
+      blasts: [0, 0, 0, 0, 0],
+      thefts: [1, 2, 2, 2, 2],
+      incidents: [4, 4, 4, 4, 4],
+    },
+  },
+  {
+    id: "n7",
+    name: "Gujranwala",
+    x: 63,
+    y: 25,
+    metrics: { crimes: 20, blasts: 1, thefts: 13, incidents: 32 },
+    series: {
+      crimes: [4, 4, 4, 4, 4],
+      blasts: [0, 0, 1, 0, 0],
+      thefts: [3, 2, 3, 3, 2],
+      incidents: [6, 6, 7, 6, 7],
+    },
+  },
+];
